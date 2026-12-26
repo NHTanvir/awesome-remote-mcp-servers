@@ -1,0 +1,9 @@
+name = "Clayton Cybersecurity"
+vendor = "Clayton Cybersecurity"
+endpoint = "https://claytoncyber.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/claytoncybersecurity/claytoncyber-mcp"
+category = "monitoring"
+blurb = "Audits cloud, Kubernetes, IaC, CI/CD, DNS/DMARC, MCP/A2A configs, logs, CVEs, and passive BGP/RPKI exposure offline with zero signup."
+official = true
