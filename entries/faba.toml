@@ -1,0 +1,9 @@
+name = "FABA"
+vendor = "FABA"
+endpoint = "https://fabair-agents.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://fabair-agents.com/docs/"
+category = "code"
+blurb = "Zero-auth remote MCP server for Base USDC x402 API discovery, free trial utilities, and live agent arenas."
+official = true
