@@ -1,0 +1,10 @@
+name = "APIMaster MCP"
+vendor = "APIMaster"
+endpoint = "https://apimaster.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://apimaster.ai/mcp/setup"
+category = "design"
+blurb = "List available models, generate images or video clips against account balance, and retrieve results by task ID."
+official = true
+maintainer = false
