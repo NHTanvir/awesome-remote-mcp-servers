@@ -1,0 +1,10 @@
+name = "All AI Data API"
+vendor = "All AI LLC"
+endpoint = "https://api.allaiforms.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://api.allaiforms.com/"
+category = "business"
+blurb = "Generates PDF and Word documents, invoices and quotes, fills PDF forms, and runs business calculators and data lookups."
+official = true
+maintainer = false
