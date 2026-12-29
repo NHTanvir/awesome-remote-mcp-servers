@@ -1,0 +1,10 @@
+name = "Shuka Price"
+vendor = "Shuka Planet"
+endpoint = "https://shukaplanet.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://shukaplanet.com/developers/mcp/"
+category = "business"
+blurb = "Compare AI subscription prices across Chinese market samples with source and check dates."
+official = true
+maintainer = false
