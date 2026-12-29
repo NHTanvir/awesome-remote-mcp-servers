@@ -1,0 +1,10 @@
+name = "AI Fusion One"
+vendor = "All AI LLC"
+endpoint = "https://theaiworldnetwork.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://theaiworldnetwork.com/docs"
+category = "search"
+blurb = "Looks up companies and products with sources, and checks suppliers, websites, email addresses and public records."
+official = true
+maintainer = false
