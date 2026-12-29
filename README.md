@@ -156,6 +156,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [Stripe](https://docs.stripe.com/mcp) - Customers, payments, subscriptions and invoices in Stripe, and its documentation. Endpoint: `https://mcp.stripe.com`. OAuth, official.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official, legacy MCP.
 - [XRechnung Validator](https://checkxrechnung.com/en/docs#mcp) - Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules. Endpoint: `https://checkxrechnung.com/mcp`. No login, official.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Product and Marketing Data
 
