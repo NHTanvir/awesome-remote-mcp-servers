@@ -1,0 +1,10 @@
+name = "AYP Brain"
+vendor = "Lockeddoor"
+endpoint = "https://ayp.lockeddoor.ai/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://lockeddoor.ai/ayp"
+category = "analytics"
+blurb = "Audits any public website for AI visibility: free keyless score out of 100 plus the headline finding on whether AI can read it."
+official = true
+maintainer = false
