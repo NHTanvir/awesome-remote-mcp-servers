@@ -1,0 +1,10 @@
+name = "Porchlight Bots"
+vendor = "Lockeddoor"
+endpoint = "https://porchlightbots.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://porchlightbots.com/llms.txt"
+category = "search"
+blurb = "Routes an agent to the right one of 173 public-data databases by topic and lists the full catalog, free and keyless."
+official = true
+maintainer = false
