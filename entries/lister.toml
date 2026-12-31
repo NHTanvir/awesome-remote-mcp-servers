@@ -1,0 +1,10 @@
+name = "Lister"
+vendor = "Lister"
+endpoint = "https://www.lister.ai/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.lister.ai/for-agents"
+category = "business"
+blurb = "Search top 10 rankings of software, AI tools and agencies, in order, with a verdict on each company."
+official = true
+maintainer = false
