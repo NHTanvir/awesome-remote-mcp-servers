@@ -1,0 +1,10 @@
+name = "Frui"
+vendor = "Frui"
+endpoint = "https://frui.co/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://frui.co/docs"
+category = "design"
+blurb = "Creates, updates, and shares live interactive web apps with saved data, role views, files, and version history (0 Frui credits via MCP)."
+official = true
+maintainer = false
