@@ -1,0 +1,10 @@
+name = "ContentRoof"
+vendor = "ContentRoof"
+endpoint = "https://contentroof.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://contentroof.com/mcp"
+category = "design"
+blurb = "Generate finished narrated 1080p explainers, 3D films, science simulations, data stories, and microdramas in 14 languages."
+official = true
+maintainer = false
