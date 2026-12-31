@@ -1,0 +1,10 @@
+name = "Open Agent Guide"
+vendor = "Open Agent Guide"
+endpoint = "https://www.openagentguide.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.openagentguide.com/connect-agent/"
+category = "search"
+blurb = "Find AI tools with a free plan and zero data retention. Check the sources for vendor claims such as SOC 2 compliance."
+official = true
+maintainer = false
