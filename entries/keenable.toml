@@ -1,0 +1,10 @@
+name = "Keenable"
+vendor = "Keenable"
+endpoint = "https://api.keenable.ai/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://docs.keenable.ai/mcp-server"
+category = "search"
+blurb = "Searches the web and reads pages as clean Markdown."
+official = true
+maintainer = false
