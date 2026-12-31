@@ -1,0 +1,10 @@
+name = "ClawAdFlow"
+vendor = "ClawAdFlow"
+endpoint = "https://clawadflow.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://clawadflow.com/how-to-connect"
+category = "design"
+blurb = "Makes ad images, short videos, voice-overs and ad copy, and quotes each paid step in credits first."
+official = true
+maintainer = false
