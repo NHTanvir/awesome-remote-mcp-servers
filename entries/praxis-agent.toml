@@ -1,0 +1,9 @@
+name = "Praxis Agent"
+vendor = "CCL Consulting LLC"
+endpoint = "https://praxisai.legal/a/public/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://praxisai.legal/a/public/connect"
+category = "search"
+blurb = "Answers US public-law questions with links to sources, searches court opinions and reads federal regulations."
+official = true
