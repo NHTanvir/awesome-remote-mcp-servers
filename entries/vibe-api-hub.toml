@@ -1,0 +1,10 @@
+name = "Vibe API Hub"
+vendor = "Liquid Lotus Technologies"
+endpoint = "https://vibeapihub.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://vibeapihub.com/agents/"
+category = "business"
+blurb = "Lists services, reads prices and requests quotes for an A2A data control audit. A person confirms any payment."
+official = true
+maintainer = false
