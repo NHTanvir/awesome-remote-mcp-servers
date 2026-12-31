@@ -8,13 +8,3 @@ category = "business"
 blurb = "Searches local business offers, reads each listing's agent.json, and dry-runs checkout or negotiation before buyer approval."
 official = true
 maintainer = false
-
-
-
-
-
-
-
-
-
-
