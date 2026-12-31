@@ -5,6 +5,6 @@ transport = "streamable-http"
 auth = "none"
 docs_url = "https://www.openagentguide.com/connect-agent/"
 category = "search"
-blurb = "Find AI tools with a free plan and zero data retention. Check the sources for vendor claims such as SOC 2 compliance."
+blurb = "Compare AI tools by task, pricing, trust (data retention), integrations (MCP, SDKs) and portability (self-hosting, data export)."
 official = true
 maintainer = false
