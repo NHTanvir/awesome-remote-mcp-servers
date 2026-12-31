@@ -1,0 +1,10 @@
+name = "esports-odds"
+vendor = "esports-odds"
+endpoint = "https://mcp.esports-odds.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://esports-odds.com/guides/esports-odds-mcp"
+category = "analytics"
+blurb = "Compares esports odds across bookmakers: CS2, LoL, Dota 2 and Valorant. Delayed demo without a key; paid or beta keys add live and history."
+official = true
+maintainer = false
