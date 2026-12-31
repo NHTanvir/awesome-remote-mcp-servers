@@ -1,0 +1,10 @@
+name = "Remembrance"
+vendor = "Dream Ark, Inc."
+endpoint = "https://remembrance.dev/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://remembrance.dev/docs/remembrancer#opt-mcp"
+category = "code"
+blurb = "Finds reviewed coding skills and opens their steps so an agent can repeat a check, such as keyboard focus order on a form."
+official = true
+maintainer = false
