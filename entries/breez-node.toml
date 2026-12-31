@@ -1,0 +1,10 @@
+name = "Breez Node"
+vendor = "Breez Node"
+endpoint = "https://breeznode.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/breeznode/vless-reality-client-matrix"
+category = "code"
+blurb = "Parses VLESS-REALITY URIs into Sing-box JSON and Mihomo YAML, estimates travel VPN data usage, and compares pay-as-you-go VPN costs."
+official = true
+maintainer = false
