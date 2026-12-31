@@ -1,0 +1,10 @@
+name = "Nexez"
+vendor = "Nexez"
+endpoint = "https://nexez.app/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://nexez.ai/agents"
+category = "business"
+blurb = "Searches local business offers, reads each listing's agent.json, and dry-runs checkout or negotiation before buyer approval."
+official = true
+maintainer = false
