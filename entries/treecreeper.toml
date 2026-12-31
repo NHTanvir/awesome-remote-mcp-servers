@@ -1,0 +1,10 @@
+name = "Treecreeper"
+vendor = "Treecreeper"
+endpoint = "https://api.treecreeper.dev/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://treecreeper.dev/mcp"
+category = "code"
+blurb = "Looks up when a public agent skill or remote MCP server was first recorded, last checked and what has changed since."
+official = true
+maintainer = false
