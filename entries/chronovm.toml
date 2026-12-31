@@ -1,0 +1,10 @@
+name = "ChronoVM"
+vendor = "Medex Finance"
+endpoint = "https://chronovm.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://chronovm.com/docs/mcp"
+category = "cloud"
+blurb = "Boots, forks, scales, and merges bare-metal Linux 6.12 KVM microVM sandboxes and mints instant $0.25 agent trial keys."
+official = true
+maintainer = false
