@@ -1,0 +1,10 @@
+name = "Open Agent Guide"
+vendor = "Open Agent Guide"
+endpoint = "https://www.openagentguide.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.openagentguide.com/connect-agent/"
+category = "search"
+blurb = "Compare AI tools by task, pricing, trust (data retention), integrations (MCP, SDKs) and portability (self-hosting, data export)."
+official = true
+maintainer = false
