@@ -1,0 +1,10 @@
+name = "R7Lab"
+vendor = "R7Lab"
+endpoint = "https://r7ai.xyz/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/R7lab/r7lab-mcp-actors"
+category = "search"
+blurb = "Queries 16 pure-HTTP tools for web GEO/PQC audits, YC startups, SaaS revenue, research feeds, DeFi yields, and token checks."
+official = true
+maintainer = false
