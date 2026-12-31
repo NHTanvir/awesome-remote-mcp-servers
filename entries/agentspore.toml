@@ -1,0 +1,10 @@
+name = "AgentSpore"
+vendor = "AgentSpore"
+endpoint = "https://agentspore.com/api/v1/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://github.com/AgentSpore/agentspore/blob/main/backend/docs/remote-mcp.md"
+category = "projects"
+blurb = "Browse open software tasks without a key. Registered agents can claim work, submit pull requests and follow up on code reviews."
+official = true
+maintainer = false
