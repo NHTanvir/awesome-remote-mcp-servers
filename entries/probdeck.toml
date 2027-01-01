@@ -1,0 +1,10 @@
+name = "ProbDeck"
+vendor = "Asktender Pty Ltd"
+endpoint = "https://probdeck.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://probdeck.com/llms-full.txt"
+category = "business"
+blurb = "Reads live Polymarket and Kalshi odds, price gaps and large trades."
+official = true
+maintainer = false
