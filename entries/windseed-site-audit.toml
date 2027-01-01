@@ -1,0 +1,10 @@
+name = "WindSeed Site Audit"
+vendor = "WindSeed"
+endpoint = "https://mcp.windtask.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://mcp.windtask.com/"
+category = "analytics"
+blurb = "Run live SPF/DMARC email checks, technical SEO audits, Shopify CRO checks, and SaaS pricing benchmark lookups."
+official = true
+maintainer = false
