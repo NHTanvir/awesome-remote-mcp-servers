@@ -1,0 +1,10 @@
+name = "UTXO Metrics"
+vendor = "UTXO Metrics"
+endpoint = "https://api.utxometrics.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://utxometrics.com/llms-full.txt"
+category = "analytics"
+blurb = "Reads Bitcoin on-chain metrics such as MVRV, SOPR, fees and whale movements."
+official = true
+maintainer = false
