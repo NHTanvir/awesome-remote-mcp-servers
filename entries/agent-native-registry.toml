@@ -1,0 +1,10 @@
+name = "Agent Native Registry"
+vendor = "Agent Native Registry"
+endpoint = "https://agentnativeregistry.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://agentnativeregistry.com/mcp"
+category = "search"
+blurb = "Search 1,450+ APIs and MCP servers scored on live probes, compare tools, build MCP stacks, and audit any URL."
+official = true
+maintainer = false
