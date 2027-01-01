@@ -1,0 +1,9 @@
+name = "BellAveGo"
+vendor = "BellAveGo"
+endpoint = "https://www.bellavego.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.bellavego.com/assistants"
+category = "search"
+blurb = "Searches open US finance, law and real estate jobs and internships by class year, city or employer, with posting dates and links."
+official = true
