@@ -1,0 +1,10 @@
+name = "wai"
+vendor = "wai"
+endpoint = "https://www.wellnessa-i.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.wellnessa-i.com/agents"
+category = "business"
+blurb = "Explains what wai does in a clinic, lists plans, checks integrations and security status, and requests a demo."
+official = true
+maintainer = false
