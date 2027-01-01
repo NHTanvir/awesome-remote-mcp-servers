@@ -1,0 +1,10 @@
+name = "InvoMCP"
+vendor = "Merevaik Grupp OÜ"
+endpoint = "https://mcp.invomcp.eu/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://invomcp.eu/llms-full.txt"
+category = "business"
+blurb = "Validates XRechnung, ZUGFeRD and Peppol invoices and explains validation errors."
+official = true
+maintainer = false
