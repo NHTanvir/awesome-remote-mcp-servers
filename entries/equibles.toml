@@ -1,0 +1,10 @@
+name = "Equibles"
+vendor = "Equibles, Lda"
+endpoint = "https://mcp.equibles.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://equibles.com/mcp"
+category = "search"
+blurb = "Reads stock, ETF, options, filings, transcript, estimate and 13F data, and manages account portfolios and watchlists."
+official = true
+maintainer = false
