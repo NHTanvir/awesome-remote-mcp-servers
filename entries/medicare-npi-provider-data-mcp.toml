@@ -1,0 +1,10 @@
+name = "Medicare NPI & Provider Data MCP"
+vendor = "NPI Data Lab"
+endpoint = "https://medicare-npi-mcp.mcpize.run/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://mcpize.com/mcp/medicare-npi-mcp"
+category = "search"
+blurb = "Looks up US provider NPIs, verifies billing providers, pulls 2020-2024 Medicare payment stats and searches ICD-10-CM/HCPCS codes."
+official = true
+maintainer = false
