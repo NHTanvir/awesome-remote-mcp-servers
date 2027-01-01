@@ -1,0 +1,10 @@
+name = "Italian Police Certificate"
+vendor = "Shoshin Labs"
+endpoint = "https://italianpolicecertificate.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://italianpolicecertificate.com/agents?utm_source=github-nhtanvir-italianpolicecertificate"
+category = "search"
+blurb = "Checks which Italian criminal record certificates a visa or immigration application needs, and quotes and tracks certificate orders."
+official = true
+maintainer = false
