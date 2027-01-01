@@ -1,0 +1,10 @@
+name = "Renter Rules"
+vendor = "Shoshin Labs"
+endpoint = "https://renterrules.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://renterrules.com/agents?utm_source=github-nhtanvir-renterrules"
+category = "search"
+blurb = "Checks which US car rental brands accept debit cards or young drivers, and explains deposits and one-way rental rules."
+official = true
+maintainer = false
