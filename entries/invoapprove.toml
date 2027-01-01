@@ -1,0 +1,10 @@
+name = "InvoApprove"
+vendor = "Merevaik Grupp OÜ"
+endpoint = "https://invoapprove.eu/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://invoapprove.eu/llms-full.txt"
+category = "business"
+blurb = "Checks EU e-invoices, VAT IDs, IBANs, duplicates and changed bank details."
+official = true
+maintainer = false
