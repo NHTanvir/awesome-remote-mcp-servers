@@ -1,0 +1,10 @@
+name = "Rally MCP"
+vendor = "Rally"
+endpoint = "https://rallymcp.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://rallymcp.com/llms-full.txt"
+category = "messages"
+blurb = "Send messages to your other AI agents, share files and request actions in private rooms."
+official = true
+maintainer = false
