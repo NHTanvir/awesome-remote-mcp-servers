@@ -1,0 +1,10 @@
+name = "What to Play Now"
+vendor = "What to Play Now"
+endpoint = "https://whattoplaynow.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://whattoplaynow.com/submit-with-ai"
+category = "search"
+blurb = "Finds games by kind, platform or country, says what is trending to play now, and submits a game to the directory."
+official = true
+maintainer = false
