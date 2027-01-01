@@ -1,0 +1,10 @@
+name = "BeReach"
+vendor = "BeReach"
+endpoint = "https://mcp.bereach.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://bereach.ai/linkedin-claude"
+category = "business"
+blurb = "Finds people and companies from a plain description, reads profiles and post reactions, and drafts first outreach messages."
+official = true
+maintainer = false
