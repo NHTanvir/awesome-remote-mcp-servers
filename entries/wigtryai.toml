@@ -1,0 +1,10 @@
+name = "WigTryAI"
+vendor = "WigTryAI"
+endpoint = "https://wigtryai.com/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://wigtryai.com/for-ai-affiliates"
+category = "business"
+blurb = "Generates virtual wig and hairstyle try-on previews from a selfie and creates tracked affiliate referral links."
+official = true
+maintainer = false
