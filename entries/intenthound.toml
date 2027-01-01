@@ -1,0 +1,10 @@
+name = "IntentHound"
+vendor = "IntentHound"
+endpoint = "https://app.getintenthound.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://getintenthound.com/mcp-guide"
+category = "business"
+blurb = "Queries 0-100 AI-scored buying-intent leads from Facebook groups, Reddit, and X, updates statuses, and drafts replies."
+official = true
+maintainer = false
