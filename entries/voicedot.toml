@@ -1,0 +1,10 @@
+name = "Voicedot"
+vendor = "Good Sheet Sp. z o.o."
+endpoint = "https://mcp.voicedot.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://voicedot.ai/en/docs/mcp"
+category = "design"
+blurb = "Reads feedback pinned to website elements, checks team replies and prepares a review round after a change."
+official = true
+maintainer = false
