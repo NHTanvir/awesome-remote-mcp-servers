@@ -1,0 +1,10 @@
+name = "3DAI"
+vendor = "3DAI"
+endpoint = "https://3dai.in/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://3dai.in/mcp"
+category = "design"
+blurb = "Searches 1.8 million free commercial-use 3D models and returns download links, licences and credit lines."
+official = true
+maintainer = false
