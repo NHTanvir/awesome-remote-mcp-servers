@@ -1,0 +1,10 @@
+name = "Veselo AI"
+vendor = "Veselo AI"
+endpoint = "https://veselo.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://veselo.ai/en/connect"
+category = "search"
+blurb = "Generates video, images, speech, transcriptions, reranked search results, and text completions across 306+ AI models."
+official = true
+maintainer = true
