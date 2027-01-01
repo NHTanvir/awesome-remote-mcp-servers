@@ -1,0 +1,10 @@
+name = "Bibijia"
+vendor = "Yunduanka"
+endpoint = "https://bibijia.xn--9kq20j616b.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://bibijia.xn--9kq20j616b.com"
+category = "search"
+blurb = "Compares live prices for AI subscriptions and digital accounts across 74 merchants, lowest first. Price check only, no checkout."
+official = true
+maintainer = false
