@@ -1,0 +1,10 @@
+name = "BillNorm"
+vendor = "Merevaik Grupp OÜ"
+endpoint = "https://billnorm.eu/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://billnorm.eu/llms-full.txt"
+category = "business"
+blurb = "Extracts, validates and converts supplier e-invoices into accounting drafts."
+official = true
+maintainer = false
