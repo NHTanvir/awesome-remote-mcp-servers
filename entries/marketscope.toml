@@ -1,0 +1,10 @@
+name = "MarketScope"
+vendor = "WindSeed"
+endpoint = "https://marketscope.windseed.app/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://marketscope.windseed.app/"
+category = "analytics"
+blurb = "Search commercial SaaS pricing, digital marketplaces, App Store, Google Play, and Chrome extension data."
+official = true
+maintainer = false
