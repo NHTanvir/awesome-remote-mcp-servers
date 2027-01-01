@@ -1,0 +1,9 @@
+name = "MCP Desk"
+vendor = "MCP Desk"
+endpoint = "https://mcp.mcpdesk.ai/oauth/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://mcpdesk.ai/docs"
+category = "cloud"
+blurb = "Runs commands, edits files and manages services on your own Windows, macOS, Linux and Android machines."
+official = true
