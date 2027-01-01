@@ -5,6 +5,6 @@ transport = "streamable-http"
 auth = "api-key"
 docs_url = "https://verpeak.com/SKILL.md"
 category = "analytics"
-blurb = "Queries 30-day AI search visibility KPIs across 10 AI engines, grades factual and pricing claims in stored AI answers, and generates remediation fix packs."
+blurb = "Queries 30-day AI search visibility KPIs across 10 AI engines, grades factual and pricing claims, and generates remediation fix packs."
 official = true
 maintainer = true
