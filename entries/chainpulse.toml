@@ -1,0 +1,10 @@
+name = "ChainPulse"
+vendor = "ChainPulse"
+endpoint = "https://api.chainpulseee.lol/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://chainpulseee.lol/agents.html"
+category = "search"
+blurb = "Live crypto market data for agents: prices, top coins, DeFi TVL, DEX pairs and Fear & Greed. No API key."
+official = true
+maintainer = false
