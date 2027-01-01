@@ -1,0 +1,10 @@
+name = "FinHot"
+vendor = "FinHot"
+endpoint = "https://finhot.wangdada8208.xyz/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://finhot.wangdada8208.xyz/en/agent"
+category = "search"
+blurb = "Reads FinHot's bilingual Chinese/English financial news: latest briefings, hot topics, topic search and daily, weekly or monthly digests."
+official = true
+maintainer = false
