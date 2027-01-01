@@ -1,0 +1,10 @@
+name = "Cotillion"
+vendor = "Cotillion"
+endpoint = "https://www.cotillion.ai/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.cotillion.ai/developers/mcp"
+category = "search"
+blurb = "Creates AI interview briefs, invites participants and scores transcripts with verbatim quotes."
+official = true
+maintainer = false
