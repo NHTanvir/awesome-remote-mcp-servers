@@ -1,0 +1,10 @@
+name = "DataPorium"
+vendor = "DataPorium LLC"
+endpoint = "https://mcp.dataporium.io/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://dataporium.tech/mcp"
+category = "search"
+blurb = "Reads US stock, SEC filing, economic and layoff data, plus home prices and area facts down to the ZIP code. Needs a paid key."
+official = true
+maintainer = false
