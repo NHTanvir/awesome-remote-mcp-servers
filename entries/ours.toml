@@ -1,0 +1,10 @@
+name = "Ours"
+vendor = "Ours"
+endpoint = "https://api.ours.meme/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/oursmemeg-dev/ours-mcp"
+category = "search"
+blurb = "Scan perpetual futures markets on BNB Smart Chain, compare funding rates and prepare unsigned trades for the user to sign."
+official = true
+maintainer = false
