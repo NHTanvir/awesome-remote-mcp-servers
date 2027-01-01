@@ -1,0 +1,9 @@
+name = "SELA"
+vendor = "SELA"
+endpoint = "https://sela-esqueci.vercel.app/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://sela-esqueci.vercel.app"
+category = "code"
+blurb = "Signed, verifiable receipts that let AI agents prove what they did or delivered."
+official = true
