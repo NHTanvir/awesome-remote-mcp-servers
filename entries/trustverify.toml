@@ -1,0 +1,10 @@
+name = "TrustVerify"
+vendor = "TrustVerify"
+endpoint = "https://mcp.trustverify.co.uk/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://trustverify.co.uk"
+category = "business"
+blurb = "Create identity checks, screen names for sanctions and PEPs, and check UK companies."
+official = true
+maintainer = false
