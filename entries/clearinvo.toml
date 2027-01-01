@@ -1,0 +1,10 @@
+name = "ClearInvo"
+vendor = "Merevaik Grupp OÜ"
+endpoint = "https://clearinvo.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://clearinvo.com/llms-full.txt"
+category = "business"
+blurb = "Converts Stripe invoices and credit notes into European electronic invoices."
+official = true
+maintainer = false
