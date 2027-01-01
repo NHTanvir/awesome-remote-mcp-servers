@@ -1,0 +1,10 @@
+name = "Scanify"
+vendor = "Scanify"
+endpoint = "https://mcp.scanify.to/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://scanify.to/developers/agents"
+category = "search"
+blurb = "Checks links, files, scripts and sign-in pages for phishing and malware, and answers allow, review or block with reasons."
+official = true
+maintainer = false
