@@ -1,0 +1,10 @@
+name = "ShortsMonkey"
+vendor = "ShortsMonkey"
+endpoint = "https://mcp.shortsmonkey.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://www.shortsmonkey.com/en/youtube-mcp"
+category = "analytics"
+blurb = "Finds YouTube videos with high views relative to channel size, checks trending Shorts by region and analyzes a video by URL."
+official = true
+maintainer = false
