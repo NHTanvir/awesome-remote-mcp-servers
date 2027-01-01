@@ -1,0 +1,9 @@
+name = "SuperMailbox"
+vendor = "HARD TAB LLC"
+endpoint = "https://api.supermailbox.app/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://supermailbox.app/connect-claude-email"
+category = "messages"
+blurb = "Searches, summarizes, and drafts replies across connected Gmail, iCloud, Outlook, Yahoo, Fastmail, and IMAP inboxes."
+official = true
