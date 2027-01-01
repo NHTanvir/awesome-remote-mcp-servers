@@ -1,0 +1,10 @@
+name = "Vocaware"
+vendor = "Vocaware"
+endpoint = "https://vocaware.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://vocaware.com/developers/mcp"
+category = "business"
+blurb = "Compares Vocaware receptionist plans, estimates missed-call revenue, reads trade scripts and simulates a receptionist call."
+official = true
+maintainer = false
