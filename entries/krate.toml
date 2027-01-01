@@ -1,0 +1,10 @@
+name = "Krate"
+vendor = "Krate"
+endpoint = "https://hub.krate.tech/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://krate.tech/docs/pages/make-an-app-with-claude.html"
+category = "code"
+blurb = "Builds an app from the code an agent writes and returns a link that opens it; also searches the public app gallery."
+official = true
+maintainer = false
