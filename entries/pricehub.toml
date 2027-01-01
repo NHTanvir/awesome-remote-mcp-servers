@@ -1,0 +1,10 @@
+name = "PriceHub"
+vendor = "PriceHub Israel"
+endpoint = "https://pricehub.co.il/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/alexmakarovmail/pricehub-mcp"
+category = "search"
+blurb = "Compare live electronics prices in Israel across 17 categories, 110+ stores, verified Eilat 0% VAT deals, warranty types, and daily drops."
+official = true
+maintainer = false
