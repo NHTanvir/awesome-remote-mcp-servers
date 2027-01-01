@@ -1,0 +1,10 @@
+name = "LGDA Music"
+vendor = "LGDA Technologies"
+endpoint = "https://lgda.podu.dev/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://lgda-technologies.github.io/lgda-records/"
+category = "business"
+blurb = "Bundle-first $0.05 x402 session plan and measured calm-music track selection for agents; signed JSON receipt, no login."
+official = true
+maintainer = false
