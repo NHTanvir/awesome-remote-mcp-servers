@@ -1,0 +1,10 @@
+name = "BlenderAPI"
+vendor = "BlenderAPI"
+endpoint = "https://blenderapi.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://blenderapi.com/mcp"
+category = "design"
+blurb = "Checks .blend files, estimates render costs and renders frames with Blender Cycles."
+official = true
+maintainer = false
