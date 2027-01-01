@@ -1,0 +1,10 @@
+name = "A1 Lane"
+vendor = "A1 Lane"
+endpoint = "https://a1lane.ai/mcp/v1"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.a1lane.ai/mcp/overview"
+category = "business"
+blurb = "Schedule and publish social posts across 12 platforms plus 8 community connectors with per-destination delivery receipts."
+official = true
+maintainer = false
