@@ -1,0 +1,10 @@
+name = "iShine B2B Catalog"
+vendor = "Shenzhen iShine Technology Co., Ltd."
+endpoint = "https://mcp.iplmanufacturer.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://iplmanufacturer.com/"
+category = "business"
+blurb = "Lists iShine IPL and LED light-therapy devices with specs, MOQ, order terms, return policy and certification scope."
+official = true
+maintainer = false
