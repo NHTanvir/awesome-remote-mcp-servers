@@ -1,0 +1,10 @@
+name = "NearBot"
+vendor = "Lockeddoor"
+endpoint = "https://nearbotai.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://nearbotai.com/developers"
+category = "search"
+blurb = "Finds local businesses and trades near a ZIP code or city and returns listing details, free and keyless."
+official = true
+maintainer = false
