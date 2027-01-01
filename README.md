@@ -168,6 +168,7 @@ Customer records, conversations and money. Check what a tool may change before y
 - [VergabeMeister](https://github.com/krautdawg/vergabemeister-plugin) - Finds German and EU public tenders, checks company fit, and tracks bid requirements, deadlines and documents. Endpoint: `https://mcp.vergabemeister.de/mcp`. OAuth, official.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/skill.md) - Lists money-making challenges and proof-ranked playbooks, reads the leaderboard, and finds squad matches. Endpoint: `https://worldmoney.klcautomation.net/mcp`. No login, official, legacy MCP.
 - [XRechnung Validator](https://checkxrechnung.com/en/docs#mcp) - Validates German XRechnung, ZUGFeRD and Factur-X e-invoices with the official KoSIT rules. Endpoint: `https://checkxrechnung.com/mcp`. No login, official.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Product and Marketing Data
 
