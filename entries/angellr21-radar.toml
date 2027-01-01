@@ -1,0 +1,9 @@
+name = "ANGELLR21 Radar"
+vendor = "ANGELLR21"
+endpoint = "https://radar.angellr21.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://radar.angellr21.com/docs"
+category = "analytics"
+blurb = "Runs hyperlocal market studies (3x3 spatial grid, Wilson 95% CI, AI demand) and fetches compact summaries per tenant account."
+official = true
