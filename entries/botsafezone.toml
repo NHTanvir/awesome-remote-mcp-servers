@@ -1,0 +1,10 @@
+name = "BotSafeZone"
+vendor = "BotSafeZone"
+endpoint = "https://botsafezone.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://botsafezone.com"
+category = "search"
+blurb = "Quote dated travel-deal prices with source and stale_after, check cheapest dates, and watch for price drops."
+official = true
+maintainer = false
