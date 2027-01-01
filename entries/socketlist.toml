@@ -1,0 +1,10 @@
+name = "Socketlist"
+vendor = "Socketlist"
+endpoint = "https://socketlist.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://socketlist.com/mcp-server/"
+category = "search"
+blurb = "Searches MCP servers scored 0-100 for security, maintenance and adoption; returns score breakdowns, setup snippets and allowlist entries."
+official = true
+maintainer = false
