@@ -1,0 +1,10 @@
+name = "Business Site Audit"
+vendor = "Black Label Tech"
+endpoint = "https://audit-mcp.blacklabelbots.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp"
+category = "design"
+blurb = "Checks a public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL for each finding."
+official = true
+maintainer = false
