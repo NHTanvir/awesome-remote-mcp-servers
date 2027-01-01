@@ -1,0 +1,10 @@
+name = "TokPortal"
+vendor = "TokPortal"
+endpoint = "https://app.tokportal.com/api/ext/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://developers.tokportal.com/mcp"
+category = "analytics"
+blurb = "Schedules posts and tracks results on TikTok and Instagram accounts operated by human managers."
+official = true
+maintainer = false
