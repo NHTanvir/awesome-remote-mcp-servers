@@ -1,0 +1,10 @@
+name = "ConstantCoder"
+vendor = "ConstantCoder"
+endpoint = "https://constantcoder.ai/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://constantcoder.ai/developers/mcp"
+category = "code"
+blurb = "Evaluates public GitHub repositories for agent readiness and retrieves public evaluations and README badges."
+official = true
+maintainer = false
