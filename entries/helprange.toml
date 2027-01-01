@@ -1,0 +1,9 @@
+name = "HelpRange"
+vendor = "HelpRange"
+endpoint = "https://www.helprange.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.helprange.com/mcp-server"
+category = "messages"
+blurb = "Creates tracked document links and data rooms in HelpRange and reports who read which pages."
+official = true
