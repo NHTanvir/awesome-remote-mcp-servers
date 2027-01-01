@@ -1,0 +1,10 @@
+name = "Chrade"
+vendor = "Chrade"
+endpoint = "https://app.chrade.com/api/v1/agent/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://chrade.com/developers/mcp"
+category = "search"
+blurb = "Answers questions about US public companies from their SEC filings, with the cited passage behind each claim."
+official = true
+maintainer = false
