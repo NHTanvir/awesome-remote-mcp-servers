@@ -1,0 +1,10 @@
+name = "MyLastWill"
+vendor = "Systemic Altruism Foundation"
+endpoint = "https://mylastwill.org/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://mylastwill.org/agents/"
+category = "search"
+blurb = "51-state U.S. will, probate, and intestacy rules, IRS charity EIN lookup, and pre-tax IRA tax-alpha calculations."
+official = true
+maintainer = false
