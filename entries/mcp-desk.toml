@@ -1,0 +1,9 @@
+name = "MCP Desk"
+vendor = "MCP Desk"
+endpoint = "https://mcp.mcpdesk.ai/oauth/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://mcpdesk.ai/docs"
+category = "cloud"
+blurb = "Gives your own AI full remote control of any machine you own: commands, files, services and the screen. No SSH, RDP, VNC or open ports."
+official = true
