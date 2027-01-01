@@ -1,0 +1,10 @@
+name = "secuveri"
+vendor = "secuveri GmbH"
+endpoint = "https://mcp.secuveri.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://app.secuveri.com/docs/mcp"
+category = "business"
+blurb = "Creates identity and age verification links, reads verification results and runs sanctions and PEP screenings."
+official = true
+maintainer = false
