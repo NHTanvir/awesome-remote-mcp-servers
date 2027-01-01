@@ -1,0 +1,10 @@
+name = "TestMu Embody"
+vendor = "TestMu AI"
+endpoint = "https://embody-mcp.lambdatest.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/LambdaTest/embody"
+category = "cloud"
+blurb = "Leases Macs, Linux VMs, mobile simulators and real phones, then taps, types, takes screenshots and reads device logs."
+official = true
+maintainer = false
