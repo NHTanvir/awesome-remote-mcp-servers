@@ -1,0 +1,9 @@
+name = "FileFeed"
+vendor = "FileFeed"
+endpoint = "https://api.sftpsync.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://docs.filefeed.io/mcp-server/overview"
+category = "messages"
+blurb = "Creates SFTP logins for clients, reads and shares the files they send, and sets up pipelines that turn files into JSON."
+official = true
