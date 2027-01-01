@@ -1,0 +1,10 @@
+name = "Enhanciar"
+vendor = "Enhanciar"
+endpoint = "https://enhanciar.in/enhanciar/mcp/"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://enhanciar.in/mcp"
+category = "search"
+blurb = "Asks your team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub a question and returns the answer with a source link."
+official = true
+maintainer = false
