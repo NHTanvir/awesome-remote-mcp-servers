@@ -1,0 +1,10 @@
+name = "Peptides For Pets"
+vendor = "Peptides For Pets"
+endpoint = "https://peptidesfor.dog/api/mcp/"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://peptidesfor.dog/ai/connect/"
+category = "search"
+blurb = "Checks shops that sell pet peptides and looks up peptides and conditions for dogs, cats and horses."
+official = true
+maintainer = false
