@@ -1,0 +1,9 @@
+name = "Infron Docs"
+vendor = "Infron"
+endpoint = "https://infronai.gitbook.io/docs/~gitbook/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://infron.ai/docs/llms.txt"
+category = "docs"
+blurb = "Searches the Infron API documentation and retrieves pages about models, routing and billing."
+official = true
