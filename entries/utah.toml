@@ -1,0 +1,10 @@
+name = "Utah"
+vendor = "Black Label Tech"
+endpoint = "https://aithatsee.com/utah/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://aithatsee.com/docs/mcp"
+category = "code"
+blurb = "Searches and reads the web, drives a cloud browser, runs programs on a cloud Linux computer and asks Utah's models."
+official = true
+maintainer = false
