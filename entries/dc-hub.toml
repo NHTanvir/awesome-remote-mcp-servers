@@ -1,0 +1,10 @@
+name = "DC Hub"
+vendor = "DC Hub"
+endpoint = "https://dchub.cloud/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://gitlab.com/azmartone671/dchub-mcp-server"
+category = "search"
+blurb = "The orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity."
+official = true
+maintainer = false
