@@ -1,0 +1,10 @@
+name = "VidTidy"
+vendor = "VidTidy"
+endpoint = "https://mcp.vidtidy.cn/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://github.com/langgoo5249-a11y/vidtidy-mcp"
+category = "design"
+blurb = "Clean up your own videos: remove burned-in subtitles and watermarks, enhance quality, extract copy, check AI traces."
+official = true
+maintainer = false
