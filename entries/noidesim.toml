@@ -1,0 +1,10 @@
+name = "NoIDeSim"
+vendor = "NoIDeSim"
+endpoint = "https://www.noidesim.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.noidesim.com/api-docs-for-ai"
+category = "search"
+blurb = "Searches travel eSIM plans for 180+ countries and creates orders paid with crypto or Telegram Stars, no account or ID."
+official = true
+maintainer = false
