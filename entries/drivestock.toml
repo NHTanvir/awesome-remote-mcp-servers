@@ -1,0 +1,10 @@
+name = "DriveStock"
+vendor = "DriveStock"
+endpoint = "https://drivestock.eu/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://drivestock.eu/en/mcp/"
+category = "business"
+blurb = "Looks up industrial drive and automation parts by part number, compares net prices by condition and sends quote requests."
+official = true
+maintainer = false
