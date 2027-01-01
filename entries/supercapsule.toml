@@ -1,0 +1,10 @@
+name = "SuperCapsule"
+vendor = "punkAI"
+endpoint = "https://supercapsule.me/mcp/"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://supercapsule.me/guides/en/connect-ai"
+category = "projects"
+blurb = "Search, read, and save personal bookmarks, AI knowledge notes, YouTube summaries, and auto-updating topic wikis."
+official = true
+maintainer = false
