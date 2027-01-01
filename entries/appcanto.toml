@@ -1,0 +1,10 @@
+name = "Appcanto"
+vendor = "Appcanto"
+endpoint = "https://api.appcanto.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://github.com/Younkyum/appcanto-mcp"
+category = "analytics"
+blurb = "Queries App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, payouts, ASO ranks, and reviews across 21 MCP tools."
+official = true
+maintainer = false
