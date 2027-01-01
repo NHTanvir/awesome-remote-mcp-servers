@@ -1,0 +1,10 @@
+name = "SiteLens"
+vendor = "SignalBeam"
+endpoint = "https://signalbeam.dev/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://signalbeam.dev/docs#mcp"
+category = "search"
+blurb = "Finds pricing and careers links, web technologies and MX, SPF and DMARC records for a public site you have permission to check."
+official = true
+maintainer = false
