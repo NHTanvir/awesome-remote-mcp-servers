@@ -1,0 +1,10 @@
+name = "Viewlify"
+vendor = "Viewlify"
+endpoint = "https://viewlify.app/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://viewlify.app/tiktok-data-api"
+category = "analytics"
+blurb = "Finds public TikTok videos that beat their creator's usual views and rising hashtags by niche. Preview without a key, full search with one."
+official = true
+maintainer = false
