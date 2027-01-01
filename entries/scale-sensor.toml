@@ -1,0 +1,10 @@
+name = "Scale Sensor"
+vendor = "Vasundhara Solutions Lab LLP"
+endpoint = "https://core.scalesensor.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://scalesensor.com/mcp"
+category = "analytics"
+blurb = "Answers questions about mobile app reviews, refunds, revenue and ad results, and reports spam reviews when asked."
+official = true
+maintainer = false
