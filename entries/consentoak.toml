@@ -1,0 +1,10 @@
+name = "Consentoak"
+vendor = "Merevaik Grupp OÜ"
+endpoint = "https://consentoak.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://consentoak.com/docs.html"
+category = "design"
+blurb = "Scans public websites for cookies and trackers, drafts cookie banner settings, and reads consent totals."
+official = true
+maintainer = false
