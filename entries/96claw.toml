@@ -1,0 +1,10 @@
+name = "96Claw"
+vendor = "96Claw"
+endpoint = "https://96claw.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://96claw.com/mcp"
+category = "search"
+blurb = "Queries live web search, macro FX rates, crypto market spreads, website security checks, and LLM routing with free and x402 tools."
+official = true
+maintainer = true
