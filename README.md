@@ -74,6 +74,7 @@ Deploy apps and work with databases in your own accounts.
 - [Render](https://render.com/docs/mcp-server) - Services, databases, metrics and logs on Render. Endpoint: `https://mcp.render.com/mcp`. OAuth, official.
 - [Supabase](https://supabase.com/docs/guides/ai-tools/mcp) - Projects, tables, migrations, edge functions and logs in Supabase. Endpoint: `https://mcp.supabase.com/mcp`. OAuth, official.
 - [Vercel](https://vercel.com/docs/agent-resources/vercel-mcp) - Projects, deployments, logs and web analytics on Vercel, and its documentation. Endpoint: `https://mcp.vercel.com`. OAuth, official.
+- [ZapX](https://zap-hosting.com/en/mcp) - Manages game servers, VPS, dedicated servers, TeamSpeak servers, Discord bots and domains at ZAP-Hosting; some tools need a ZapX Pass. Endpoint: `https://zap-hosting.com/api/mcp`. OAuth, official.
 
 ## Monitoring and Incidents
 
