@@ -1,0 +1,10 @@
+name = "GoBloom"
+vendor = "GoBloom"
+endpoint = "https://mcp.gobloom.me/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://gobloom.me/connector"
+category = "design"
+blurb = "Build, design, check, and publish professional websites with pages, blog, forms, custom domains, and rollback."
+official = true
+maintainer = false
