@@ -1,0 +1,10 @@
+name = "GC Airport Transfers"
+vendor = "GC Airport Transfers"
+endpoint = "https://gc-airporttransfers.com/wp-json/atb-gateway/v1/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://gc-airporttransfers.com.au/ai-agent-gateway/"
+category = "search"
+blurb = "Gets private airport and cruise transfer quotes, checks availability, and sends booking requests for the Gold Coast, Brisbane and Byron Bay."
+official = true
+maintainer = false
