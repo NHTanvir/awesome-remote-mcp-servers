@@ -1,0 +1,10 @@
+name = "Linnex"
+vendor = "Linnex"
+endpoint = "https://linnex.io/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://linnex.io/documentation/en/mcp/"
+category = "projects"
+blurb = "Search project documents, compare passages with decisions in shared memory and check related tasks."
+official = true
+maintainer = false
