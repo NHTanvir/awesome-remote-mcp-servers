@@ -1,0 +1,10 @@
+name = "The Wellness"
+vendor = "The Wellness"
+endpoint = "https://www.thewellnesslondon.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.thewellnesslondon.com/agents"
+category = "search"
+blurb = "Finds private GPs, blood tests, scans and specialists in 19 cities, with fees, and gives a link to confirm."
+official = true
+maintainer = false
