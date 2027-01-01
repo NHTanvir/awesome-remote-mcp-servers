@@ -5,5 +5,5 @@ transport = "streamable-http"
 auth = "oauth"
 docs_url = "https://mcpdesk.ai/docs"
 category = "cloud"
-blurb = "Runs commands, edits files and manages services on your own Windows, macOS, Linux and Android machines."
+blurb = "Runs commands, edits files and manages services on your own computers without SSH, RDP or VNC. No service control on Android."
 official = true
