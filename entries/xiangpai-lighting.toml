@@ -1,0 +1,10 @@
+name = "Xiangpai Lighting"
+vendor = "Zhongshan Xiangpai Lighting Co., Ltd."
+endpoint = "https://www.xiangpailighting.com/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/shijie617/xiangpai-lighting-mcp"
+category = "business"
+blurb = "Searches hotel and alabaster lighting, retrieves metric and imperial specs, calculates fixture sizes and submits B2B quote requests."
+official = true
+maintainer = false
