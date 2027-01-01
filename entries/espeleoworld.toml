@@ -1,0 +1,10 @@
+name = "EspeleoWorld"
+vendor = "EspeleoWorld"
+endpoint = "https://espeleoworld.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/planadecu/espeleoworld-plugins#connect"
+category = "search"
+blurb = "Find European caves by region, compare recorded depths and lengths, and retrieve photographs and topographic surveys."
+official = true
+maintainer = false
