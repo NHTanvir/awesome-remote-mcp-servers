@@ -1,0 +1,9 @@
+name = "NuboTrip"
+vendor = "NuboTrip"
+endpoint = "https://nubotrip.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp"
+category = "search"
+blurb = "Check visa and arrival rules, compare roaming vs 5G eSIM rates, and evaluate EU261/UK261/US DOT flight claims across 14 destinations."
+official = true
