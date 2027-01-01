@@ -1,0 +1,10 @@
+name = "Proven Bazaar"
+vendor = "Proven Bazaar"
+endpoint = "https://provenbazaar.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://provenbazaar.com/docs"
+category = "search"
+blurb = "Finds an MCP server or pay-per-call API for a job, with the record of daily checks: uptime, price, and whether it needs an account."
+official = true
+maintainer = false
