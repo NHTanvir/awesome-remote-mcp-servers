@@ -1,0 +1,10 @@
+name = "OnTape"
+vendor = "OnTape"
+endpoint = "https://getontape.com/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://getontape.com/mcp/developers"
+category = "search"
+blurb = "Find dated stock calls in market podcasts and TV, compare speakers and follow available links to the original discussion."
+official = true
+maintainer = false
