@@ -1,0 +1,10 @@
+name = "Ace"
+vendor = "Black Label Tech"
+endpoint = "https://tryacee.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://tryacee.com/developers"
+category = "projects"
+blurb = "Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack and GitHub, and watches their events."
+official = true
+maintainer = false
