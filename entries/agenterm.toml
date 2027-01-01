@@ -1,0 +1,10 @@
+name = "Agenterm"
+vendor = "Heming9"
+endpoint = "https://agenterm.net/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/Heming9/agenterm/blob/main/docs/usage.md"
+category = "code"
+blurb = "Checks logs and runs terminal commands on a remote machine after its user approves access in the Agenterm CLI."
+official = true
+maintainer = false
