@@ -1,0 +1,10 @@
+name = "quantized.uk"
+vendor = "Quantized Labs Ltd"
+endpoint = "https://quantized.uk/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://quantized.uk/tools/"
+category = "search"
+blurb = "Checks whether a quantized model fits your GPU at a chosen context length, recommends models that fit, and prints a launch command."
+official = true
+maintainer = false
