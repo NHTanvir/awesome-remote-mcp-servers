@@ -1,0 +1,10 @@
+name = "GenPlenty"
+vendor = "Creative Value Technology Limited"
+endpoint = "https://genplenty.com/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://github.com/CreativeValue/genplenty-mcp"
+category = "design"
+blurb = "Quotes image and video jobs, submits approved renders and retrieves the finished media."
+official = true
+maintainer = false
