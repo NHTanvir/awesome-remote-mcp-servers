@@ -1,0 +1,10 @@
+name = "CALL AI for Agents"
+vendor = "CALL AI"
+endpoint = "https://api.usecallai.com/agents/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://api.usecallai.com/agents/"
+category = "analytics"
+blurb = "Runs simulated phone calls from fixed scenarios in English, French and Spanish, returning fictional results and transcripts."
+official = true
+maintainer = false
