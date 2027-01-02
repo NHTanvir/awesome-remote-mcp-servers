@@ -5,5 +5,5 @@ transport = "streamable-http"
 auth = "none"
 docs_url = "https://fabair-agents.com/docs/"
 category = "code"
-blurb = "Zero-auth remote MCP server for Base USDC x402 API discovery, free trial utilities, and live agent arenas."
+blurb = "Checks URLs, DNS, TLS, contact lists and MCP tool definitions. Most tools cost 0.001 to 0.01 USDC per call over x402."
 official = true
