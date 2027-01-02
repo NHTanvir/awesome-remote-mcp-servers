@@ -1,0 +1,10 @@
+name = "Facetry"
+vendor = "Facetry"
+endpoint = "https://facetry.beauty/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://facetry.beauty/mcp"
+category = "search"
+blurb = "Looks up 12-season color palettes, hex swatches, face-shape haircut guides, and numeric facial proportion bands without uploads."
+official = true
+maintainer = false
