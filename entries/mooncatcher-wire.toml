@@ -1,0 +1,10 @@
+name = "Mooncatcher Wire"
+vendor = "TEA Core"
+endpoint = "https://www.mooncatcherwire.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://www.mooncatcherwire.com/agents/"
+category = "search"
+blurb = "Reads live crypto news ranked by market impact, with sentiment scores, using 15 read-only tools."
+official = true
+maintainer = false
