@@ -1,0 +1,9 @@
+name = "AgentCeres"
+vendor = "Cresion AI, Inc."
+endpoint = "https://agentceres.com/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://agentceres.com/mcp"
+category = "design"
+blurb = "Edits and publishes an AgentCeres website, plans its social posts and reads its SEO data."
+official = true
