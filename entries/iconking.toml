@@ -1,0 +1,8 @@
+name = "IconKing"
+description = "Generate editable Lottie and animated SVG animations from a text prompt, with named layers and keyframes to tweak in the built-in editor."
+endpoint = "https://www.iconking.net/mcp"
+transport = "http"
+auth = "oauth"
+pricing = "freemium"
+category = "design"
+website = "https://www.iconking.net/mcp"
