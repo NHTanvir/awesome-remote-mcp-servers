@@ -1,0 +1,10 @@
+name = "footer.page"
+vendor = "footer.page"
+endpoint = "https://footer.page/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://footer.page/llms.txt"
+category = "design"
+blurb = "Publishes App Store and Google Play compliance pages for each app: homepage, privacy, terms, support, account deletion and app-ads.txt."
+official = true
+maintainer = false
