@@ -1,0 +1,10 @@
+name = "PulsePost"
+vendor = "Mark Koviazin, trading as Lil' Surprise"
+endpoint = "https://nindzia.com/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://nindzia.com/ai-agents"
+category = "business"
+blurb = "Schedules and publishes social media posts across multiple social networks, keeping each brand in a separate workspace."
+official = true
+maintainer = false
