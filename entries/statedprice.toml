@@ -5,6 +5,6 @@ transport = "streamable-http"
 auth = "none"
 docs_url = "https://statedprice.com/for-agents"
 category = "business"
-blurb = "Compares phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth and starts guest checkout."
+blurb = "Book local home services at stated prices; agents can quote and book with a card hold. DFW and Chicago: cleaning, pests, HVAC, dog grooming."
 official = true
 maintainer = false
