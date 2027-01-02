@@ -1,0 +1,10 @@
+name = "NextCV CV Tools"
+vendor = "NextCV"
+endpoint = "https://nextcv.net/api/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://nextcv.net/en/mcp"
+category = "search"
+blurb = "Scores a CV from 0 to 100 with fixes, and compares a CV with a job ad to list the keywords it is missing."
+official = true
+maintainer = false
