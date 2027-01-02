@@ -1,0 +1,10 @@
+name = "VideoTranslator"
+vendor = "VideoTranslator.org"
+endpoint = "https://videotranslator.org/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://videotranslator.org/docs/mcp"
+category = "design"
+blurb = "Transcribes, translates subtitles, and generates AI voice dubbing for videos across 31 languages, with SRT/VTT/ASS and MP4 export."
+official = true
+maintainer = false
