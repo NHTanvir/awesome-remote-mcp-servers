@@ -1,0 +1,10 @@
+name = "RemMap"
+vendor = "RemMap"
+endpoint = "https://remmap.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://remmap.com/quickstart#hosted-mcp"
+category = "code"
+blurb = "Audits MCP configurations and agent skills for security issues and checks website agent readiness."
+official = true
+maintainer = false
