@@ -1,0 +1,10 @@
+name = "Shiqu MCP"
+vendor = "Shiqu"
+endpoint = "https://www.shiqu.net/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://www.shiqu.net/mcp"
+category = "search"
+blurb = "Find new tech products and rankings; read-only tools work without a token."
+official = true
+maintainer = false
