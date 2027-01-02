@@ -1,0 +1,9 @@
+name = "Trustline"
+vendor = "Versatly"
+endpoint = "https://trustline.app/api/mcp"
+transport = "streamable-http"
+auth = "oauth"
+docs_url = "https://trustline.app/docs/agents"
+category = "messages"
+blurb = "Creates documents from scratch or from existing PDFs, sends them for e-signature, and tracks them until signed."
+official = true
