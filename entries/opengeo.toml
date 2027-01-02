@@ -1,0 +1,10 @@
+name = "OpenGEO"
+vendor = "OpenGEO"
+endpoint = "https://mcp.getopengeo.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://getopengeo.com/mcp"
+category = "analytics"
+blurb = "Free, no-login 14-point ChatGPT Search and Google AI readiness audit and competitor page diff via check_ai_search and compare_ai_search."
+official = true
+maintainer = false
